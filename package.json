@@ -1,0 +1,15 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="card border-blue">
+            <img class="avatar" src="idoidkido.jpg" alt="ido malca with sunglasses and hat">
+            <div >
+                <h3>Ido Malca</h3>
+                <p>Unemployed</p>
+                <h4>California, USA</h4>
+            </div>
+        </div>
+    </body>
+</html>
